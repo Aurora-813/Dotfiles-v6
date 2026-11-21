@@ -177,4 +177,3 @@ hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special" })
 hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special())
 
 -- Toggle floating for all windows on the current workspace
-hl.bind(mainMod .. " + H", hl.dsp.exec_cmd("/home/aurora/.local/bin/toggle-workspace-floating"))
