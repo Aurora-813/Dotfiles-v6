@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+[[ ":${XDG_CURRENT_DESKTOP:-}:" == *:KDE:* ]] || exit 1
+PROFILE="$HOME/.local/share/emerald-kde/firefox-profile"
+mkdir -p "$PROFILE"
+exec /usr/bin/firefox --no-remote --profile "$PROFILE" --new-window "$@"

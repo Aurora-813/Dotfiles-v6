@@ -1,0 +1,3 @@
+[theme.templates.user.ratfetch]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/ratfetch.toml"
+output_path = "$XDG_CONFIG_HOME/ratfetch/config.toml"

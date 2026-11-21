@@ -1,0 +1,14 @@
+hyprland
+noctalia
+ghostty
+fish
+cava
+fastfetch
+firefox
+kitty
+alacritty
+ttf-meslo-nerd
+ttf-fantasque-nerd
+ttf-hack
+ttf-dejavu
+ttf-liberation

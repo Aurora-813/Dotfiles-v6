@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+[[ ":${XDG_CURRENT_DESKTOP:-}:" == *:KDE:* ]] || exit 1
+exec /usr/bin/ghostty \
+    --config-file="$HOME/.config/emerald-kde/ghostty/config.ghostty" "$@"

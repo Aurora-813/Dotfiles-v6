@@ -1,0 +1,3 @@
+[theme.templates.user.firefox_chrome]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/firefox-chrome.css"
+output_path = "$HOME/.mozilla/firefox/noctalia-firefox-theme.css"

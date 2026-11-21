@@ -1,0 +1,9 @@
+background = #181B28
+foreground = #00C790
+cursor-color = #009014
+selection-background = #009014
+selection-foreground = #FEFEFE
+palette = 0=#181B28
+palette = 7=#00C790
+palette = 8=#666A73
+palette = 15=#00C790

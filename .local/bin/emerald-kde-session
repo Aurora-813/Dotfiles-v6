@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+case ":${XDG_CURRENT_DESKTOP:-}:" in
+  *:KDE:*) ;;
+  *) exit 0 ;;
+esac
+
+# Allow Plasma to finish initializing before enforcing the profile.
+sleep 5
+
+plasma-apply-colorscheme EmeraldDark
+plasma-apply-desktoptheme cachyos-emerald-color
+kwriteconfig6 --file kdeglobals --group Icons --key Theme Qogir
+kwriteconfig6 --file kdeglobals --group KDE --key widgetStyle breeze
+
+for version in gtk-3.0 gtk-4.0; do
+  mkdir -p "$HOME/.config/$version"
+  kwriteconfig6 \
+    --file "$version/settings.ini" \
+    --group Settings \
+    --key gtk-theme-name Breeze-Dark
+done
+
+kbuildsycoca6 --noincremental

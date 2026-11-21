@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -e
+
+state=$(hyprctl -j getoption workspace:allfloat 2>/dev/null || true)
+
+if [[ "$state" == *'"int":1'* ]]; then
+    hyprctl dispatch workspaceopt allfloat:0
+else
+    hyprctl dispatch workspaceopt allfloat:1
+fi

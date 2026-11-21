@@ -1,0 +1,15 @@
+[logo]
+source = "CachyOS"
+small = false
+position = "left"
+color_mode = "logo"
+colors = [
+    "{{colors.primary.default.hex}}",
+    "{{colors.secondary.default.hex}}",
+]
+padding = 2
+
+[theme]
+name = "mono"
+rounded = true
+borders = true
