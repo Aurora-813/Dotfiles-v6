@@ -1,0 +1,37 @@
+/**
+ * @name System24 - Noctalia
+ * @description Refact0r System24 with live Noctalia palette colors
+ * @author Custom
+ */
+@import url('https://refact0r.github.io/system24/build/system24.css');
+
+:root {
+    --text-0: #10111b;
+    --text-1: #eee7f0;
+    --text-2: #eee7f0;
+    --text-3: #c8b9ca;
+    --text-4: #645d74;
+    --text-5: #4d465c;
+
+    --bg-1: #262237;
+    --bg-2: #1d1a2a;
+    --bg-3: #10111b;
+    --bg-4: #08090e;
+
+    --accent-1: #e6a6c8;
+    --accent-2: #e6a6c8;
+    --accent-3: #afa2d8;
+    --accent-4: #7fb6d6;
+    --accent-5: #503d4e;
+
+    --border: #4d465c;
+    --border-light: #262237;
+    --border-hover: #afa2d8;
+    --mention: #e6a6c8;
+    --mention-hover: #503d4e;
+    --link: #e6a6c8;
+    --red: #f08a9b;
+    --blue: #e6a6c8;
+    --green: #7fb6d6;
+    --yellow: #afa2d8;
+}

@@ -17,7 +17,5 @@ fish_history
 
 # Machine-specific settings
 .config/fish/fish_variables
-.config/hypr/config/monitors.lua
 
 # Machine-specific monitor configuration
-.config/hypr/config/monitors.lua
